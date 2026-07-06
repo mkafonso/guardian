@@ -54,7 +54,7 @@
   "dependencies": {
     "eta": "4.6.0",
     "picocolors": "1.1.1",
-    "yocto-spinner": "1.2.0"
+    "yocto-spinner": "1.2.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.15",
